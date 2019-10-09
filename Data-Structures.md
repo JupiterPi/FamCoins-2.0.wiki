@@ -15,6 +15,7 @@
 * Amount
 * CreatedById
 * CreatedAt
+
 * FromId
 * ToId
 
