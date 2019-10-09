@@ -1,2 +1,2 @@
 ## Insights
-* [Data Structure](
+* [Data Structures](https://github.com/JupiterPi/FamCoins-2.0/wiki/Data-Structures)
