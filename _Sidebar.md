@@ -1,2 +1,2 @@
 # Insights
-* Data structures
+* Data Structures
