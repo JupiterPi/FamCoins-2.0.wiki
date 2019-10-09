@@ -10,4 +10,12 @@
 * Currency
 * Amount
 
+### Transaction
+* Id
+* Amount
+* CreatedById
+* CreatedAt
+* FromId
+* ToId
+
 
