@@ -15,10 +15,15 @@
 * Amount
 * CreatedById
 * CreatedAt
-
-
-
 * FromId
 * ToId
 
+### MoneyRequest
+* Id
+* Amount
+* CreatedById
+* getMoneyFromId
+* CreatedAt
+* Answered
+* Answer
 
