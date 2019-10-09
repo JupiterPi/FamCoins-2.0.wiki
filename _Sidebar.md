@@ -1,3 +1,4 @@
+# Navigation
 [Home](https://github.com/JupiterPi/FamCoins-2.0/wiki/Home)
 
 ## Insights
